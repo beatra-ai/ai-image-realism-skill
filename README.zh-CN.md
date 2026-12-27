@@ -14,7 +14,7 @@
 | **能做什么** | 修复AI图片的塑料感、手指与面部破绽、重复纹理和光影违和，尽量保留人物、商品与原有构图，让已选图片更自然可信。 |
 | **底层模型** | Qwen Image 3.0、Qwen Image 2.0 Fast、MiniMax H3 Image、Qwen Image 3.0 Pro、Wan Image 2.7 Fast、Qwen Image 2.0 Pro、Wan Image 2.7 Pro、Gemini Nano Banana 3、GPT Image 2.5 Flare、GPT Image 2.5 Sunburst、GPT Image 2 |
 | **运行要求** | Python 3.10+，以及能加载 `SKILL.md` 的 Agent |
-| **费用** | 安装免费。每次生成消耗 Beatra 账号积分，只有你明确要求这次生成或批准确认卡后才会付费。 |
+| **费用** | 安装免费。Beatra 新账号赠送 600 初始积分（不过期）。支持单次购买、不自动续费（国际站 Starter $9.90 含 17,000 积分/30 天，加量包 $5 起永不过期；中国站 ¥29 起）。仅在你明确要求该次生成或批准确认卡后才扣费。 |
 | **支持的 Agent** | Claude Code、Cursor、Codex、Windsurf、Cline、OpenClaw |
 
 <p align="center"><img src="assets/hero.webp" width="800" alt="一张虚构女性的肖像，为了这个演示特意生成了蜡质皮肤、过饱和的 AI 感，修复后皮肤纹理和光线变得自然，脸、姿势、毛衣和咖啡馆背景都保持不变。由 Beatra AI 生成。"></p>
@@ -28,6 +28,12 @@
 本仓库由 [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills/tree/main/skills/ai-image-realism) 自动发布，问题请到那里反馈。
 
 ## 安装
+
+直接连接 Beatra 远程 MCP 服务（支持标准 MCP OAuth 浏览器登录授权，SSH/容器环境可用[设备码连接](https://docs.beatra.cn/zh/docs/agent-connect?utm_source=github&utm_medium=flagship&utm_campaign=ai-image-realism-skill)）：
+
+```bash
+claude mcp add --transport http beatra https://mcp.beatra.ai/mcp
+```
 
 使用 [`skills`](https://skills.sh) CLI：
 
